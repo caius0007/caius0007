@@ -19,28 +19,4 @@ Ainda não sei resolver todos os bugs, mas já aprendi que reiniciar o terminal 
 
 ---
 
-## 🧠 Atualmente aprendendo
-
-- JavaScript e Node.js
-- Desenvolvimento de APIs REST
-- Express.js
-- MySQL e modelagem de banco de dados
-- Git e GitHub
-
-**Status atual:** aprendendo a transformar `console.log()` em soluções de verdade.
-
----
-
-## 🚀 Alguns projetos
-
-Tenho trabalhado em projetos envolvendo:
-
-- APIs de gerenciamento industrial.
-- Sistemas de controle de embalagens.
-- Gerenciamento de almoxarifado.
-- Projetos de programação e lógica.
-
-Confira meus repositórios aqui no perfil!
-
----
 
