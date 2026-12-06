@@ -1,4 +1,4 @@
-# 👋 E aí! Eu sou o k7io
+# 👋 yo
 
 ### 💻 Desenvolvedor Back-end em formação
 
@@ -44,22 +44,3 @@ Confira meus repositórios aqui no perfil!
 
 ---
 
-## 🎯 Próximos objetivos
-
-- [ ] Dominar melhor JavaScript.
-- [ ] Desenvolver APIs cada vez mais completas.
-- [ ] Melhorar minha lógica com SQL.
-- [ ] Criar projetos pessoais do zero.
-- [ ] Conquistar minha primeira oportunidade na área de TI.
-
----
-
-## 📫 Vamos nos conectar?
-
-- GitHub: [@k7io](https://github.com/k7io)
-
----
-
-> "Funciona na minha máquina" não é exatamente uma documentação, mas é um começo. 😂
-
-⭐ Sempre aprendendo. Sempre desenvolvendo. Sempre tentando entender por que não funcionou.
